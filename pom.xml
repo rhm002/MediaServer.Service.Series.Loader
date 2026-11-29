@@ -22,7 +22,7 @@
         <jdk.version>25</jdk.version>
         <java.version>25</java.version>
         <lombok.version>1.18.48</lombok.version>
-        <postgresql.version>42.7.13</postgresql.version>
+        <postgresql.version>42.7.15</postgresql.version>
     </properties>
 
     <dependencies>
